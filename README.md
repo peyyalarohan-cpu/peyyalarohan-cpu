@@ -1,4 +1,4 @@
-# Rohan Peyyal
+# Rohan Peyyala
 
 I build full-stack applications with Java, Spring Boot and Angular. My personal projects also explore browser audio, voice interfaces and data analysis.
 
