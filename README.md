@@ -1,6 +1,8 @@
 # Rohan Peyyala
 
-I build full-stack applications with Java, Spring Boot and Angular. My personal projects also explore browser audio, voice interfaces and data analysis.
+I’m a full-stack developer who likes to start with a question. Could a roomful of phones play the same song in sync? Could I work on code by talking to my computer? Those questions became Mad Boosterz and RAW Voice Assistant. TeamTrack grew from a more practical one: how can a team see who owns an issue and what still needs doing?
+
+My earlier projects in Java, Angular, React and Python show how I learned to connect interfaces, APIs and data. These days I’m exploring how a gesture could move work between devices and how software could tailor training to the sport someone plays.
 
 ## Featured projects
 
