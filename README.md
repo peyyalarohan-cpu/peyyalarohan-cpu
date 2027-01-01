@@ -18,7 +18,7 @@ My earlier projects in Java, Angular, React and Python show how I learned to con
 
 **[Java Jira Ticket Bot](https://github.com/peyyalarohan-cpu/java-jira-ticket-bot)** — Create Jira issues through a local Spring Boot endpoint with configurable credentials.
 
-**[React Movie Discovery](https://github.com/peyyalarohan-cpu/react-movie-discovery)** — Search movies and save favorites in the browser. A fictional catalog makes the app usable offline after loading.
+**[React Movie Discovery](https://github.com/peyyalarohan-cpu/react-movie-discovery)** — Search movies and save favorites in the browser. A fictional sample catalog means it runs without an API key.
 
 **[Clinic Claims UI](https://github.com/peyyalarohan-cpu/clinic-claims-ui)** — Practice Angular form handling with a claim-entry workflow and synthetic claim history.
 
